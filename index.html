@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Camila & Mateo · 12.12.2026</title>
+<meta name="theme-color" content="#F7F5F0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Serif+Display&family=Jost:wght@300;400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="locked">
+
+<div class="cover" id="cover">
+  <div class="cover-in">
+    <p class="ed-kicker">EDICIÓN ESPECIAL · NUESTRA BODA</p>
+    <div class="ed-frame">
+      <img src="img/foto4.jpg" alt="Camila y Mateo">
+    </div>
+    <h2 class="ed-cover-title">CAMILA <em>&amp;</em> MATEO</h2>
+    <p class="ed-date">12 · DICIEMBRE · 2026</p>
+    <button class="btn-dark pulse" id="open" type="button">ABRIR INVITACIÓN</button>
+    <p class="ed-hint">♪ Incluye música de fondo</p>
+  </div>
+</div>
+
+<button class="mbtn on" id="mbtn" type="button" aria-label="Música">
+  <svg class="onn" viewBox="0 0 24 24"><path d="M9 3v11.3A3.5 3.5 0 1 0 11 17.5V7.4l8-1.6v7.5a3.5 3.5 0 1 0 2 3.2V3.9z"/></svg>
+  <svg class="off" viewBox="0 0 24 24"><path d="M9 3v11.3A3.5 3.5 0 1 0 11 17.5V7.4l8-1.6v7.5a3.5 3.5 0 1 0 2 3.2V3.9z" opacity=".5"/><path d="M3 3l18 18" stroke="#fff" stroke-width="2"/></svg>
+</button>
+
+<main class="page">
+  <section class="ed-hero">
+    <div class="ed-top-bar">
+      <span>VOL. 01</span>
+      <span>PUEBLA, MÉXICO</span>
+      <span>2026</span>
+    </div>
+    <h1 class="ed-main-title">CAMILA<br><span>&amp;</span> MATEO</h1>
+    <div class="ed-hero-img">
+      <img src="img/foto4.jpg" alt="Novios">
+    </div>
+    <p class="ed-quote rv">“Hay momentos en la vida que son especiales por sí solos, pero compartirlos con quienes amas los vuelve inolvidables.”</p>
+  </section>
+
+  <section class="sec border-top">
+    <div class="ed-player rv">
+      <div class="ed-p-info">
+        <span class="ed-tag">NUESTRA CANCIÓN</span>
+        <h3>Turning Page — Sleeping At Last</h3>
+      </div>
+      <div class="ed-p-controls">
+        <button id="prev" type="button">⏮</button>
+        <button class="pp paused" id="pp" type="button"><span class="ic-play">▶</span><span class="ic-pause">❚❚</span></button>
+        <button id="next" type="button">⏭</button>
+        <div class="bar" id="bar"><i id="prog"></i></div>
+        <span id="tcur" class="ed-time">0:00</span>
+      </div>
+    </div>
+
+    <div class="parents-grid rv">
+      <div>
+        <span class="ed-tag">PADRES DE LA NOVIA</span>
+        <p>Sr. Alejandro Mendoza<br>Sra. Valeria Castillo</p>
+      </div>
+      <div>
+        <span class="ed-tag">PADRES DEL NOVIO</span>
+        <p>Sr. Fernando Ríos<br>Sra. Sofía Navarro</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark-sec">
+    <span class="ed-tag light rv">CUENTA REGRESIVA</span>
+    <div class="ed-cd rv" id="cd">
+      <div><b id="cd-d">00</b><span>DÍAS</span></div>
+      <div><b id="cd-h">00</b><span>HRS</span></div>
+      <div><b id="cd-m">00</b><span>MIN</span></div>
+      <div><b id="cd-s">00</b><span>SEG</span></div>
+    </div>
+  </section>
+
+  <section class="sec border-top">
+    <span class="ed-tag rv">ITINERARIO &amp; SEDES</span>
+    <h2 class="ed-sec-title rv">Sábado 12 de Diciembre</h2>
+
+    <div class="ed-venue rv">
+      <div class="v-num">01</div>
+      <div class="v-body">
+        <h4>CEREMONIA RELIGIOSA · 16:30 HRS</h4>
+        <h3>Templo de Santo Domingo</h3>
+        <p>Av. 5 de Mayo 407, Centro Histórico, Puebla</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="ed-link">VER UBICACIÓN →</a>
+      </div>
+    </div>
+
+    <div class="ed-venue rv">
+      <div class="v-num">02</div>
+      <div class="v-body">
+        <h4>RECEPCIÓN &amp; BANQUETE · 19:00 HRS</h4>
+        <h3>Hacienda San José Actipan</h3>
+        <p>Camino Real a Cholula, San Andrés Cholula</p>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="ed-link">VER UBICACIÓN →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec border-top">
+    <div class="ed-gallery rv">
+      <img src="img/foto2.jpg" alt="Anillos">
+      <img src="img/foto3.jpg" alt="Atardecer">
+    </div>
+  </section>
+
+  <section class="sec border-top">
+    <div class="ed-info-box rv">
+      <span class="ed-tag">DRESS CODE</span>
+      <h3>Etiqueta Rigurosa / Black Tie</h3>
+      <p>Mujeres: Vestido largo (reservar blanco y marfil).<br>Hombres: Smoking o traje oscuro.</p>
+    </div>
+
+    <div class="ed-info-box rv" style="margin-top:20px">
+      <span class="ed-tag">MESA DE REGALOS</span>
+      <h3>Lluvia de Sobres &amp; Liverpool</h3>
+      <p>Código de evento: <strong>51489201</strong><br>Contaremos con buzón en la recepción.</p>
+    </div>
+  </section>
+
+  <section class="sec dark-sec">
+    <span class="ed-tag light rv">R.S.V.P.</span>
+    <h2 class="ed-sec-title light rv">Confirma tu asistencia</h2>
+    <p class="ed-rsvp-p rv">Agradeceremos confirmar antes del 15 de noviembre de 2026.</p>
+    <a href="https://wa.me/520000000000?text=Hola,%20confirmo%20mi%20asistencia%20a%20la%20boda%20de%20Camila%20y%20Mateo" target="_blank" rel="noopener" class="btn-light rv">CONFIRMAR POR WHATSAPP</a>
+  </section>
+
+  <footer class="ed-footer">
+    <p>C &amp; M · 2026</p>
+  </footer>
+</main>
+
+<div id="ytwrap" aria-hidden="true" style="position:fixed;left:-9999px;top:0;width:220px;height:220px"><div id="yt"></div></div>
+<script src="js/main.js"></script>
+</body>
+</html>
